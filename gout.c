@@ -1,5 +1,6 @@
 #include <stdio.h>
 int main () {
-    printf("hello world");
-    return ;
+    printf("hello world/n");
+    printf("tutp hard");
+    return 0;
 }
